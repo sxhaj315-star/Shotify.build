@@ -1,0 +1,11 @@
+{
+  "name": "SHOTIFY",
+  "short_name": "SHOTIFY",
+  "description": "Your aesthetic camera studio",
+  "start_url": "/Shotify.build/",
+  "scope": "/Shotify.build/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101010",
+  "theme_color": "#101010"
+}
