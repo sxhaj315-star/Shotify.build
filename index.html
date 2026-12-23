@@ -158,6 +158,14 @@ const img=document.getElementById('overlay');
 if(!img.src){document.getElementById('reference').click();return;}
 img.style.display=img.style.display==='none'?'block':'none';
 }
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(
+      "/Shotify.build/service-worker.js"
+    );
+  });
+}
 </script>
 </body>
 </html>
